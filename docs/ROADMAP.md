@@ -1,4 +1,6 @@
-# OpsDeck roadmap to 1.0
+# OpsDeck roadmap to 1.0 — historical
+
+> **Historical planning record.** The dated checkpoints below are preserved as written and do not describe the current release or source status. See [Product Status](PRODUCT_STATUS.md) and [v1.1.0 Release Notes](RELEASE_NOTES_1_1_0.md) for the current recorded position.
 
 Current authority (2026-10-04): **Main — OpsDeck 1.0 Pre-RC**, with all-nine-phase bounded acceptance and mutation accounting **117 / 56 / 37 / 34 / 7 / 12**. Package/internal identity remains 0.8.0; no new tag or release. [Current Main state](MAIN_PRE_RC_STATE_20261004.md) supersedes the historical snapshots below for current product status. Task Description HTTP 500 is known debt, excluded from dispatch/counts.
 

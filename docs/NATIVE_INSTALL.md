@@ -1,6 +1,6 @@
-# Native installation — OpsDeck 1.1.0
+# Native installation — OpsDeck
 
-Current source product identity and IPM manifest version are **OpsDeck 1.1.0 — Guided Contextual Learning**, not yet published. See [RELEASE_NOTES_1_1_0.md](RELEASE_NOTES_1_1_0.md) for baseline reconciliation. The following archive qualification belongs to the earlier 1.0.0 package. The exact archive attached to the [v1.0.0 release](https://github.com/KennethJSmithDev/OpsDeck/releases/tag/v1.0.0) passed the qualification in [RC_1_0_0_QUALIFICATION_20261004.md](RC_1_0_0_QUALIFICATION_20261004.md). Public registry availability and `zpm install opsdeck` are not yet verified; install the release archive directly.
+For the qualified GitHub release, use the exact [v1.0.0 release archive](https://github.com/KennethJSmithDev/OpsDeck/releases/tag/v1.0.0) and the recorded [qualification](RC_1_0_0_QUALIFICATION_20261004.md). The current source identity is v1.1.0; loading source and installing the published release are distinct paths. See [Product Status](PRODUCT_STATUS.md) for qualification and dated Open Exchange observations. Registry-route installation remains unverified in the recorded reconciliation.
 
 ## Scope and prerequisites
 

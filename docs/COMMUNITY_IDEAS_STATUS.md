@@ -1,8 +1,8 @@
-> Current source target: **OpsDeck 1.1.0 - Guided Contextual Learning** (unpublished). Claims below retain their historical 1.0 package scope. Open Exchange lists 1.0.1 but links an IPM 1.0.0 archive. See [baseline reconciliation and 1.1.0 release notes](RELEASE_NOTES_1_1_0.md); do not treat the historical quick-start as installing 1.1.0.
-
 # Community ideas status — OpsDeck 1.0.0
 
-Product state and all claims below are reconciled to qualified release commit `be35ed89c21e91079b0152ba4572f0700839b515`. The release reports 117 exposed, 56 runtime-observed, 37 reproduced, and 34 independently verified SysAdmin operations, with 7 exposed mutation endpoints and 12 qualified mutation workflows. Full regression is 259 tests; shipped manifest is 610,382 bytes. No Community Ideas bonus, award, or unverified submission is claimed by these product capabilities.
+The Ideas Portal marks [DPI-I-261](https://ideas.intersystems.com/ideas/DPI-I-261) **Done by Community** and identifies OpsDeck as an implementation. Its [Hall of Fame announcement](https://community.intersystems.com/post/intersystems-ideas-news-34) lists Kenneth Smith (`@Doc`) among new members. The scope below remains tied to the qualified v1.0.0 release.
+
+Product state and all claims below are reconciled to qualified release commit `be35ed89c21e91079b0152ba4572f0700839b515`. The release reports 117 exposed, 56 runtime-observed, 37 reproduced, and 34 independently verified SysAdmin operations, with 7 exposed mutation endpoints and 12 qualified mutation workflows. Full regression is 259 tests; shipped manifest is 610,382 bytes. The implementation and qualification claims below are limited to the recorded product evidence.
 
 This record distinguishes Community Ideas Portal requests from adjacent product capabilities. Similarity alone is not an implementation or bonus claim.
 
@@ -10,7 +10,7 @@ This record distinguishes Community Ideas Portal requests from adjacent product 
 
 | Field | Status |
 |---|---|
-| Community status | Community Opportunity; requested behavior complete at the qualified Docker fixture scope. |
+| Community status | The Ideas Portal marks the idea Done by Community and names OpsDeck as an implementation; the qualification below is limited to the recorded Docker fixture scope. |
 | Problem requested | Discover available and installed packages and install packages from the administration portal. |
 | OpsDeck implementation | Live installed inventory, bounded configured-repository discovery, version relationships, reviewed install/remove plans, confirmation, shared executor, authoritative inventory read-back and Evidence receipts. |
 | Semantic equivalence | Operators discover available and installed packages and install the selected package from the Packages workspace. One locally controlled package was installed and removed through this UI. |
