@@ -1,6 +1,6 @@
 # Native installation — OpsDeck 1.1.0
 
-Current source product identity and IPM manifest version are **OpsDeck 1.1.0 — Guided Contextual Learning**, not yet published. See [RELEASE_NOTES_1_1_0.md](RELEASE_NOTES_1_1_0.md) for baseline reconciliation. The following archive qualification belongs to the earlier 1.0.0 package. The exact archive attached to the [v1.0.0 release](https://github.com/KennethJSmithDev/OpsDeck/releases/tag/v1.0.0) passed the qualification in [RC_1_0_0_QUALIFICATION_20261004.md](RC_1_0_0_QUALIFICATION_20261004.md). Public registry availability and `zpm install opsdeck` are not yet verified; install the release archive directly.
+Current source and manifest: **1.1.0**. [Open Exchange](https://openexchange.intersystems.com/package/OpsDeck) offers a 1.1.0 download whose bytes differ from the [native lifecycle-tested 1.1.0 export](NATIVE_1_1_0_QUALIFICATION_20261016.md). A fresh install of the Open Exchange download is not established. The exact archive procedure below uses the independently qualified **[GitHub 1.0.0 release](https://github.com/KennethJSmithDev/OpsDeck/releases/tag/v1.0.0)**. Do not substitute another artifact.
 
 ## Scope and prerequisites
 

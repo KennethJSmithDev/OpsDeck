@@ -1,5 +1,7 @@
 # OpsDeck v1.1.0 — Guided Contextual Learning
 
+**November 29 distribution check.** The archive linked by Open Exchange was 2,637,926 bytes; SHA-256 `8493bda111283a0e88d6aa4d02190e34cb3055765b5ac65557246f9bb0167977`. Its manifest identifies `opsdeck` 1.1.0. It is byte-distinct from the 166,083-byte [October 16 native export](NATIVE_1_1_0_QUALIFICATION_20261016.md). This was a download and manifest check, not an install or browser qualification.
+
 Status: **v1.1.0 source merged into main**; test-gated Safe Demo deployment is a separate publication step. **The latest published GitHub release remains v1.0.0; current Open Exchange listing/link evidence is recorded below, separately from unverified registry installation and full installed-1.1.0 browser RC**. Accepted guided-learning correction: `f43660b2978f08e8738603d83d3c7f077206482d`, preserving parent `10f880496194ad563d94a58f820fb57a8966a1ee` and beginner substrate `2624376dd6cdf0402e152ed62dc59766524f5eae`.
 
 ## Public listing and download link — 2026-10-29

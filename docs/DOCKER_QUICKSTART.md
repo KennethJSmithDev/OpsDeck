@@ -1,4 +1,4 @@
-> Current source target: **OpsDeck 1.1.0 - Guided Contextual Learning** (unpublished). Claims below retain their historical 1.0 package scope. Open Exchange lists 1.0.1 but links an IPM 1.0.0 archive. See [baseline reconciliation and 1.1.0 release notes](RELEASE_NOTES_1_1_0.md); do not treat the historical quick-start as installing 1.1.0.
+> **This quick start uses the qualified GitHub 1.0.0 archive, not 1.1.0.** Current source is 1.1.0. [Open Exchange](https://openexchange.intersystems.com/package/OpsDeck) offers a 1.1.0 download distinct from the lifecycle-tested native export. See the [release notes](RELEASE_NOTES_1_1_0.md).
 
 # Docker quick start (IRIS 2026.2)
 
